@@ -3,6 +3,5 @@
 
 
 \## Recipes
-
-\- \[Pancakes](recipes/pancakes.md)
-
+- [Pancakes](recipes/pancakes.md)
+- Pizza (coming soon)
