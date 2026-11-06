@@ -4,5 +4,5 @@
 
 \## Recipes
 
-\- (no recipes yet)
+\- \[Pancakes](recipes/pancakes.md)
 
