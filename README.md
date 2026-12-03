@@ -1,7 +1,5 @@
-\# Recipe Book
+# Recipe Book
 
-
-
-\## Recipes
+## Recipes
 - [Pancakes](recipes/pancakes.md)
 - Pizza (coming soon)
